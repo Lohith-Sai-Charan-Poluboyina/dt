@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P. Lohith Sai Charan | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    background: #111a30;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+section {
+    padding: 90px 10%;
+    min-height: 65vh;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 90vh;
+    gap: 30px;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.home h1 span {
+    color: #00e5ff;
+}
+
+.home h3 {
+    color: #00e5ff;
+    font-size: 23px;
+}
+
+.home p {
+    color: #c5ccdc;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #00e5ff;
+    color: #07111f;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 5px solid #00e5ff;
+    background: #17243b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    color: #00e5ff;
+    flex-shrink: 0;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #00e5ff;
+}
+
+.about p {
+    text-align: center;
+    color: #c5ccdc;
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #17243b;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #263a59;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c5ccdc;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #c5ccdc;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111a30;
+    color: #c5ccdc;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+
+    .profile {
+        width: 190px;
+        height: 190px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Lohith.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+
+    <div>
+        <h3>Hello, Welcome to My Portfolio!</h3>
+
+        <h1>I'm <span>P. Lohith Sai Charan</span></h1>
+
+        <h3>CSE - Data Science Student</h3>
+
+        <p>
+            I am studying at NRI University.
+            I am interested in technology, programming
+            and learning new skills. My goal is to become
+            a successful software professional.
+        </p>
+
+        <a href="#about" class="btn">About Me</a>
+    </div>
+
+    <div class="profile">PL</div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        My name is P. Lohith Sai Charan.
+        I am a student at NRI University,
+        pursuing Computer Science and Engineering
+        in Data Science.
+        I enjoy learning programming, exploring
+        new technologies and improving my technical
+        knowledge. I want to build useful projects
+        and develop my career in the IT industry.
+    </p>
+
+</section>
+
+<section id="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>University</h3>
+            <p>NRI University</p>
+            <p>Computer Science and Engineering</p>
+            <p>Specialization: Data Science</p>
+        </div>
+
+        <div class="card">
+            <h3>Course</h3>
+            <p>B.Tech</p>
+            <p>CSE - Data Science</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Add your programming languages here.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Add your HTML, CSS and JavaScript skills here.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Science</h3>
+            <p>Add your data science skills here.</p>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <p>Communication, Teamwork and Problem Solving.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Project 1</h3>
+            <p>Add your first project description here.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 2</h3>
+            <p>Add your second project description here.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 3</h3>
+            <p>Add your third project description here.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p>Name: P. Lohith Sai Charan</p>
+    <p>University: NRI University</p>
+    <p>Department: CSE - Data Science</p>
+    <p>Email: Add your email address</p>
+
+    <a href="mailto:your-email@example.com" class="btn">
+        Send Email
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 P. Lohith Sai Charan | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
